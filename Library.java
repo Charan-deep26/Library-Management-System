@@ -5,7 +5,6 @@ public class Library {
     private Map<String,Member> members;
     private Map<String,Loan> loans;
     private int today;
-    Map<String,Queue<Member>>reservations;
 
     Library(){
         this.items=new HashMap<>();
